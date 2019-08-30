@@ -1,8 +1,0 @@
-# Fav movies
-|MOVIES|RD|RATING|
-|--|--|--|
- |BAHUBALI|2016|4|
- |MSD|2017|5|
-|BHAAGI|2016|4|
- |KGF|2018|5|
-
