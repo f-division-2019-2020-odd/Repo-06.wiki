@@ -14,7 +14,8 @@ There are many such machines in large scale eg: namkeen masala mixer, ribbon bla
 * Images:
 ### 2. NAMKEEN MASALA MIXING MACHINE
 * Functions: It mix the Namkeen with spices of our choice evenly ,and reduce the number of labours
-* Components: Ribbon blender-As it rotates ,so that it evenly mix the namkeen with spices
+* Components: Ribbon blender-As it rotates ,so that it evenly mix the namkeen with spices,screw running machine,container,controlling system,motor
+* Sub-components-inlet,outlet,wire
 * Link
 * image
 ### 3. DOUBLE PADDLE MASALA MIXING MACHINE
@@ -24,14 +25,14 @@ There are many such machines in large scale eg: namkeen masala mixer, ribbon bla
 * Link
 * Image
 ### 4. DOUBLE CONE BLENDER
-* Functions: This machine consists of a blender which has mixing shafts which mixes the spices properly. Spices and  snacks are transferred from the loaded hopper by suction pressure of vacuum pump and the mixed snacks are taken outside from the outlet.
+* Functions: This machine consists of a blender which has mixing shafts which is connected to the motor which rotates either clockwise or anticlockwise direction.This shafts mixes the spices properly. Spices and  snacks are transferred from the loaded hopper by suction pressure of vacuum pump and the mixed snacks are taken outside from the outlet.
 * Components: Blender,loaded hopper,controlling system
 * Sub components: Motor,vacuum pump,inlet,outlet
 * Image
 ### 5. V shaped mixer and blending machine
 *  Functions: This machine consists of cylinder which has a capacity of 50L and a working volume of 20L and has a mixing speed of 24r/min.It could be opperated by both manually and automatically.It consist of a v-cylinder which is asymmetric.The spices and the snacks in cylinder mix properly by moving upward and downward directions.
 * Components: V-shaped cylinder,timer,motor
-* sub-component: Valves and shackle,inlet and outlet
+* Sub-component: Valves and shackle,inlet and outlet
 * Image
 
 
