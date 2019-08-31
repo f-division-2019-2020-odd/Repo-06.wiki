@@ -4,5 +4,15 @@ A Restaurant serves a variety of snacks on their evening menu.The guests desire 
 ### PROBLEM DEFINITION
 Design a low cost machine that has to mix spices of our choice with the readymade snacks in appropriate quantity ,its main objective is to blend spices with snacks,which is in small scale and portable.
 
+### EXISTING SOLUTION
+There are many such machines in large scale eg: namkeen masala mixer, ribbon blander etc. the existing machines are costly less efficient and heavy. Our main aim is to convert those large scale machines to small scale which is low cost and more efficient. 
+
+### 1. FLAVOURING AND MIXING MACHINE
+* Functions: Mixes ready made snack and spices of our choice in a proper proportion, Proper coating of spices to the snack, minimizes the work load of employees.
+* Components: Drum type flavoring machine made up of stainless steel.
+* Sub components: Motors.
+* Images:
+
+
 
 
