@@ -23,5 +23,10 @@ There are many such machines in large scale eg: namkeen masala mixer, ribbon bla
 * Sub components: Motors, Hydraulic connectors
 * Link
 * Image
+### 4. DOUBLE CONE BLENDER
+* Functions: This machine consists of a blender which has mixing shafts which mixes the spices throughly. Spices and  snacks are transferred from the loaded hopper by suction pressure of vacuum pump.
+* Components: Blender,loaded hopper,controlling system
+* Sub components: Motor,vacuum pump
+* Image 
 
 
