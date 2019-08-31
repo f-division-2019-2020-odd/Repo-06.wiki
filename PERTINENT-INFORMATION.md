@@ -17,6 +17,11 @@ There are many such machines in large scale eg: namkeen masala mixer, ribbon bla
 * Components: Ribbon blender-As it rotates ,so that it evenly mix the namkeen with spices
 * Link
 * image
-
+### 3. DOUBLE PADDLE MASALA MIXING MACHINE
+* Functions: This machine performs various mechanisms like Blending,Agitation,Suspension and the main advantage of using this machine is that it possesses high speed choppers and the double paddle makes mixing  and flavouring process more easier. Hydraulic connectors can be given preference rather than pulleys as quick acting couplings-allow flexible tubing and equipment to be quickly and safely connected and disconnected.
+* Components: Double paddle with high speed chopper that eventually mixes the components.
+* Sub components: Motors, Hydraulic connectors
+* Link
+* Image
 
 
