@@ -14,7 +14,7 @@ There are many such machines in large scale eg: namkeen masala mixer, ribbon bla
 * Images:
 ### 2. NAMKEEN MASALA MIXING MACHINE
 * Functions: It mix the Namkeen with spices of our choice evenly ,and reduce the number of labours
-*Components: Ribbon blender-As it rotates ,so that it evenly mix the namkeen with spices
+* Components: Ribbon blender-As it rotates ,so that it evenly mix the namkeen with spices
 * Link
 * image
 
