@@ -24,9 +24,9 @@ There are many such machines in large scale eg: namkeen masala mixer, ribbon bla
 * Link
 * Image
 ### 4. DOUBLE CONE BLENDER
-* Functions: This machine consists of a blender which has mixing shafts which mixes the spices properly. Spices and  snacks are transferred from the loaded hopper by suction pressure of vacuum pump.
+* Functions: This machine consists of a blender which has mixing shafts which mixes the spices properly. Spices and  snacks are transferred from the loaded hopper by suction pressure of vacuum pump and the mixed snacks are taken outside from the outlet.
 * Components: Blender,loaded hopper,controlling system
-* Sub components: Motor,vacuum pump
+* Sub components: Motor,vacuum pump,inlet,outlet
 * Image
 ### 5. V shaped mixer and blending machine
 *  Functions: This machine consists of cylinder which has a capacity of 50L and a working volume of 20L and has a mixing speed of 24r/min.It could be opperated by both manually and automatically.It consist of a v-cylinder which is asymmetric.The spices and the snacks in cylinder mix properly by moving upward and downward directions.
