@@ -1,8 +1,8 @@
 ### NEED STATEMENT
-A Restaurant serves a variety of snacks on their evening menu.The guests desire different types and level of spices on the snacks.The chef wants an automated solution that can help the guests select the desired type and level of spices for any snack.The snack and spices should be mixed by the machine consistently before serving
+A Restaurant serves a variety of snacks on their evening menu.The guests desire different types and level of spices on the snacks.The chef wants an automated solution that can help the guests select the desired type and level of spices for any snack.The snack and spices should be mixed by the machine consistently before serving.
 
 ### PROBLEM DEFINITION
-Design a low cost machine that has to mix spices of users choice with the readymade snacks in appropriate quantity.The machine should consist of a storage section where these spices and snacks are stored.Design the machine in such a way that it is automatic and it is easily controlled by the user.The machine should consist of the shafts which as to move clockwise and anticlockwise directions so that it can mix spices and snacks properly.The machines main objective is that it should mix snacks spices consistently before serving,And it should be of small scale and portable
+Design a low cost machine that has to mix spices of users choice with the readymade snacks in appropriate quantity.The machine should consist of a storage section where these spices and snacks are stored.Design the machine in such a way that it is automatic and it is easily controlled by the user.The machine should consist of the shafts which as to move clockwise and anticlockwise directions so that it can mix spices and snacks properly.The machines main objective is that it should mix snacks spices consistently before serving,And it should be of small scale and portable.
 
 ### EXISTING SOLUTION
 There are many such machines in large scale eg: namkeen masala mixer, ribbon blander etc. the existing machines are costly less efficient and heavy. Our main aim is to convert those large scale machines to small scale which is low cost and more efficient. 
@@ -16,7 +16,7 @@ There are many such machines in large scale eg: namkeen masala mixer, ribbon bla
 ### 2. NAMKEEN MASALA MIXING MACHINE
 * Functions: It mix the Namkeen with spices of our choice evenly ,and reduce the number of labours.
 * Components: Ribbon blender-As it rotates ,so that it evenly mix the namkeen with spices,screw running machine,container,controlling system,motor.
-* Sub-components-inlet,outlet,wire
+* Sub-components-inlet,outlet,wire.
 * Link:https://www.bing.com/videos/search?q=farshaan+mixer+machine+%2fnamkeen+mixing+machine%2fmasala+mixer&&view=detail&mid=1362679C5220BC27024C1362679C5220BC27024C&&FORM=VRDGAR
 * Image:
 ### 3. DOUBLE PADDLE MASALA MIXING MACHINE
@@ -32,7 +32,7 @@ There are many such machines in large scale eg: namkeen masala mixer, ribbon bla
 * Link:https://www.bing.com/videos/search?q=double+cone+blender+MBC+INOXPA&&view=detail&mid=BDF55A3AD6AACFE260CEBDF55A3AD6AACFE260CE&&FORM=VRDGAR
 * Image:
 ### 5. V shaped mixer and blending machine
-*  Functions: It could be opperated by both manually and automatically.It consist of a v-cylinder which is asymmetric.The spices and the snacks in cylinder mix properly by moving upward and downward directions
+*  Functions: It could be opperated by both manually and automatically.It consist of a v-cylinder which is asymmetric.The spices and the snacks in cylinder mix properly by moving upward and downward directions.
 * Components: V-shaped cylinder,timer,motor.
 * Sub-component: Valves and shackle,inlet and outlet.
 * Link:https://www.bing.com/videos/search?q=powder+mixing+machine+VH-50+V+shaped+mixer+blending+machine&&view=detail&mid=A007493B0881697EF72CA007493B0881697EF72C&&FORM=VRDGAR
@@ -42,8 +42,8 @@ There are many such machines in large scale eg: namkeen masala mixer, ribbon bla
 ### 1. Flavouring and mixng machine
 A big hallow drum is mounted on shaft with a rotating mechanism. To get snack mix with desired spices.The drum is also having provision to take out/to get dropped automatically when we would like to take out the snack. Tis machine coats the snacks properly.
 ### 2. Namkeen masala mixing machine
-A simple rectangular sheet metal made box having a shaft all along with circular louvers/vertical spiral blades. The internal shaft is having a rotating mechanism either by way of V belt or with the reduction of gears the speed can be varied according to the need/requirement. With this snack can be easily mixed with masalas
-### 3. Double paddle masala mixing machine.
+A simple rectangular sheet metal made box having a shaft all along with circular louvers/vertical spiral blades. The internal shaft is having a rotating mechanism either by way of V belt or with the reduction of gears the speed can be varied according to the need/requirement. With this snack can be easily mixed with masala's.
+### 3. Double paddle masala mixing machine
 A square box sheet metal made having a circular shaft consisting of vertical strips at the end having a horizontal strip. The rotating mechanism having different variable speeds which can be selected accoeding to the requirement of food manufacturing eg;bread making mixing machine.
 ### 4. Double cone blender
 This machine consists of a blender which has mixing shaft which is connected to the motor which rotates either clockwise or anticlockwise direction. The shaft presnt in the machine mixes spices and snacks properly.
