@@ -68,5 +68,5 @@ This machine consist of cylinder which has a capacity of 50L and a working volum
 |Objectives|Good battery back up|Compact and portable|Efficient|Score|
 |--|--|--|--|--|
 |Good battery back up|*|1|1|2|
-|Compact nd portable|0|*|1|1|
+|Compact and portable|0|*|1|1|
 |Efficient|1|0|*|1|
