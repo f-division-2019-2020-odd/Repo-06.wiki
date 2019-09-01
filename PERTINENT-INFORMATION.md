@@ -12,31 +12,31 @@ There are many such machines in large scale eg: namkeen masala mixer, ribbon bla
 * Components: Drum type flavoring machine made up of stainless steel.
 * Sub components: Motors.
 * Link:https://www.bing.com/videos/search?q=flavouring+and+mixing+machine+videos&&view=detail&mid=446FCE9D761CA38F7CB8446FCE9D761CA38F7CB8&&FORM=VRDGAR
-* Image: ![flavouring and mixing machine](https://i.ytimg.com/vi/2Iod3cr893U/maxresdefault.jpg)
+   ![flavouring and mixing machine](https://i.ytimg.com/vi/2Iod3cr893U/maxresdefault.jpg)
 ### 2. NAMKEEN MASALA MIXING MACHINE
 * Functions: It mix the Namkeen with spices of our choice evenly ,and reduce the number of labours.
 * Components: Ribbon blender-As it rotates ,so that it evenly mix the namkeen with spices,screw running machine,container,controlling system,motor.
 * Sub-components-inlet,outlet,wire.
 * Link:https://www.bing.com/videos/search?q=farshaa![namkeen masala mixing machine](https://5.imimg.com/data5/XU/OV/VM/SELLER-33215542/ribbon-blender-namkeen-masala-mixer-machine-500x500.jpg)n+mixer+machine+%2fnamkeen+mixing+machine%2fmasala+mixer&&view=detail&mid=1362679C5220BC27024C1362679C5220BC27024C&&FORM=VRDGAR 
-* Image: ![namkeen masala mixing machine](https://5.imimg.com/data5/XU/OV/VM/SELLER-33215542/ribbon-blender-namkeen-masala-mixer-machine-500x500.jpg)
+   ![namkeen masala mixing machine](https://5.imimg.com/data5/XU/OV/VM/SELLER-33215542/ribbon-blender-namkeen-masala-mixer-machine-500x500.jpg)
 ### 3. DOUBLE PADDLE MASALA MIXING MACHINE
 * Functions: This machine performs various mechanisms like Blending,Agitation,Suspension and the main advantage of using this machine is that it possesses high speed choppers and the double paddle makes mixing  and flavouring process more easier. Hydraulic connectors can be given preference rather than pulleys as quick acting couplings-allow flexible tubing and equipment to be quickly and safely connected and disconnected.
 * Components: Double paddle with high speed chopper that eventually mixes the components.
 * Sub components: Motors, Hydraulic connectors.
 * Link:https://www.bing.com/videos/search?q=masala+mixing+machine&&view=detail&mid=CE9798D0DE9B6A3E881DCE9798D0DE9B6A3E881D&&FORM=VRDGAR  
-* Image: ![paddle mixer](http://www.sfengineering.in/new_image/Putty-mixer-blade.jpg)
+   ![paddle mixer](http://www.sfengineering.in/new_image/Putty-mixer-blade.jpg)
 ### 4. DOUBLE CONE BLENDER
 * Functions: This machine mixes the spices properly. Spices and  snacks are transferred from the loaded hopper by suction pressure of vacuum pump and the mixed snacks are taken outside from the outlet.
 * Components: Blender,loaded hopper,controlling system.
 * Sub components: Motor,vacuum pump,inlet,outlet.
 * Link:https://www.bing.com/videos/search?q=double+cone+blender+MBC+INOXPA&&view=detail&mid=BDF55A3AD6AACFE260CEBDF55A3AD6AACFE260CE&&FORM=VRDGAR
-* Image: ![double cone blender](https://5.imimg.com/data5/XP/NK/MY-42566678/1-500x500.jpg)
+   ![double cone blender](https://5.imimg.com/data5/XP/NK/MY-42566678/1-500x500.jpg)
 ### 5. V shaped mixer and blending machine
 *  Functions: It could be opperated by both manually and automatically.It consist of a v-cylinder which is asymmetric.The spices and the snacks in cylinder mix properly by moving upward and downward directions.
 * Components: V-shaped cylinder,timer,motor.
 * Sub-component: Valves and shackle,inlet and outlet.
 * Link:https://www.bing.com/videos/search?q=powder+mixing+machine+VH-50+V+shaped+mixer+blending+machine&&view=detail&mid=A007493B0881697EF72CA007493B0881697EF72C&&FORM=VRDGAR
-* Image: ![v shaped masala mixing machine](https://images-na.ssl-images-amazon.com/images/I/61GHZQf6IaL._SX425_.jpg)
+   ![v shaped masala mixing machine](https://images-na.ssl-images-amazon.com/images/I/61GHZQf6IaL._SX425_.jpg)
 
 ### DESCRIPTION OF ABOVE MACHINES
 ### 1. Flavouring and mixng machine
