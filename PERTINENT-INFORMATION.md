@@ -44,7 +44,7 @@ A big hallow drum is mounted on shaft with a rotating mechanism. To get snack mi
 ### 2. Namkeen masala mixing machine
 A simple rectangular sheet metal made box having a shaft all along with circular louvers/vertical spiral blades. The internal shaft is having a rotating mechanism either by way of V belt or with the reduction of gears the speed can be varied according to the need/requirement. With this snack can be easily mixed with masala's.
 ### 3. Double paddle masala mixing machine
-A square box sheet metal made having a circular shaft consisting of vertical strips at the end having a horizontal strip. The rotating mechanism having different variable speeds which can be selected accoeding to the requirement of food manufacturing eg;bread making mixing machine.
+A square box sheet metal made having a circular shaft consisting of vertical strips at the end having a horizontal strip. The rotating mechanism having different variable speeds which can be selected according to the requirement of food manufacturing eg;bread making mixing machine.
 ### 4. Double cone blender
 This machine consists of a blender which has mixing shaft which is connected to the motor which rotates either clockwise or anticlockwise direction. The shaft presnt in the machine mixes spices and snacks properly.
 ### 5. V shaped mixer and blending machine
