@@ -59,5 +59,6 @@ This machine consist of cylinder which has a capacity of 50L and a working volum
 |4|Potentiometer|It has a fixed range of motion and produces an easy to read analog output to show exactly where it been rotated|https://www.electrical4u.com|
 |5|Breadboard|It is a temporary testing tool wuth which we can break electrical connections quickely|https://www.sciencebuddies.org|
 |6|Resistor box|They limit the flow of current to other components|https://circuitglobe.com|
-
+|7|Drum|It is component where all snacks and spices are mixed|https://youtu.be/bLuYtzUGP40|
+|8|Mixing shafts|These are the components which are used in proper mixing of the spice and snacks|https://youtu.be/U2vYnmASzd0| 
 
