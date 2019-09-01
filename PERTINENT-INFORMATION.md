@@ -50,3 +50,14 @@ This machine consists of a blender which has mixing shaft which is connected to 
 ### 5. V shaped mixer and blending machine
 This machine consist of cylinder which has a capacity of 50L and a working volume of 20L and has a mixing speed of 24r/min. It consists of a V-cylinder which is assymetric.
 
+|S.NO|Components|Mechanism/working principle identified|Links|
+|--|--|--|--|
+|  |electronics/mechanical|
+|1|DC Motor|Electrical machine which converts electrical energy into mechanical energy|www.electronics-tutorials.com|
+|2|Arduino mega|Arduino is an open source microcontroller which can be programmed|www.forum.arduino.cc|
+|3|Stepper motor driver ULN2003|To drive high current loads using digital logic circuits like arduino|www.theengineeringprojects.com|
+|4|Potentiometer|It has a fixed range of motion and produces an easy to read analog output to show exactly where it been rotated|https://www.electrical4u.com|
+|5|Breadboard|It is a temporary testing tool wuth which we can break electrical connections quickely|https://www.sciencebuddies.org|
+|6|Resistor box|They limit the flow of current to other components|https://circuitglobe.com|
+
+
