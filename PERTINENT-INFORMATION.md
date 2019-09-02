@@ -15,7 +15,7 @@ Design a low cost machine that has to mix spices of users choice with the ready 
 |--|--|--|--|--|
 |Good battery back up|*|1|1|2|
 |Storage section|0|*|1|1|
-|Low cost|0|1|*|1|
+|Low cost|0|0|*|0|
 
 ### EXISTING SOLUTION
 There are many such machines in large scale eg: namkeen masala mixer, ribbon blander etc. the existing machines are costly less efficient and heavy. Our main aim is to convert those large scale machines to small scale which is low cost and more efficient. 
