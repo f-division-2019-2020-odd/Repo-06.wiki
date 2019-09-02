@@ -73,5 +73,8 @@ This machine consist of cylinder which has a capacity of 50L and a working volum
 |5|Breadboard|It is a temporary testing tool wuth which we can break electrical connections quickely|https://www.sciencebuddies.org|
 |6|Resistor box|They limit the flow of current to other components|https://circuitglobe.com|
 |7|Drum|It is component where all snacks and spices are mixed|https://youtu.be/bLuYtzUGP40|
-|8|Mixing shafts|These are the components which are used in proper mixing of the spice and snacks|https://youtu.be/U2vYnmASzd0| 
+|8|Mixing shafts|These are the components which are used in proper mixing of the spice and snacks|https://youtu.be/U2vYnmASzd0|
+
+### Our idea 
+We have take a container which has both inlet and outlet connected to it.The container should be connected with the motor,as the motor rotates the snacks and the spices inside the container mixes properly.Spices and snacks in the container are bought by a pipeline which is connected to the storage section and the inlet of the container.The container also consist of the mixing shafts for proper mixing of spices and snacks
 
