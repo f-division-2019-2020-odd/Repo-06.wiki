@@ -11,11 +11,12 @@ Design a low cost machine that has to mix spices of users choice with the ready 
 |Good battery back up|Provides option entry to the users|Mixes snacks in short time|
 |Machine should be Automatic|Easily controlled by users|Movement of shafts|
 ### PRIORITY LIST
-|Objectives|Good battery back up|Storage section|low cost|Score|
+|Objectives|Good battery back up|Storage section|low cost|Automatic|Score|
 |--|--|--|--|--|
-|Good battery back up|*|1|1|2|
-|Storage section|0|*|1|1|
-|Low cost|0|0|*|0|
+|Good battery back up|*|0|0|0|0|
+|Storage section|1|*|0|1|2|
+|Low cost|1|1|*|1|3|
+|Automatic|1|0|0|*|1|
 
 ### EXISTING SOLUTIONS
 There are many such machines in large scale eg: namkeen masala mixer, ribbon blander etc. the existing machines are costly less efficient and heavy. Our main aim is to convert those large scale machines to small scale which is low cost and more efficient. 
@@ -76,5 +77,5 @@ This machine consists of a cylinder which has a capacity of 50L and a working vo
 |8|Mixing shafts|These are the components which are used in proper mixing of the spice and snacks|https://youtu.be/U2vYnmASzd0|
 
 ### Our idea 
-We have take a container which has both inlet and outlet connected to it.The container should be connected with the motor,as the motor rotates the snacks and the spices inside the container mixes properly.Spices and snacks in the container are bought by a pipeline which is connected to the storage section and the inlet of the container.The container also consist of the mixing shafts for proper mixing of spices and snacks
+We have to take a container which has both inlet and outlet connected to it.The container should be connected with the motor,as the motor rotates the snacks and the spices inside the container mixes properly.Spices and snacks in the container are brought by a pipeline which is connected to the storage section and the inlet of the container.The container also consist of the mixing shafts for proper mixing of spices and snacks.
 
