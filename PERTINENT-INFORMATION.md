@@ -22,7 +22,7 @@ A Restaurant serves a variety of snacks on their evening menu.The guests desire 
 |--|--|
 |Objectives|The machine should be portable and mix at least two type of spices, the machine must be weighing 1-2kg . machine should accept manual command in choosing flavour|
 |Constraints|machine should possess good battery back up that last for 5 hours, size of the machine should be of the dimension 5*5*5 and the budget should not exceed 5000|
-|Functions|It should serve the mixed snacks with in 2-3 min and should give the notification either by buzzering or beeping. Rate of dispence of mixed snacks should be 50gm|
+|Functions|It should serve the mixed snacks with in 2-3 min and should give the notification either by buzzering or beeping. Rate of dispence of mixed snacks should be 50gm/bowl|
 
 ### Observations.
 1. Cost efficient
