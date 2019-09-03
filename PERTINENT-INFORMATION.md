@@ -38,7 +38,12 @@ A Restaurant serves a variety of snacks on their evening menu.The guests desire 
 |Even and consistent mixing|0|0|1|*|1|
 
 ### PROBLEM DEFINITION.
-Design a low cost machine that has to mix spices of users choice with the ready made snacks in appropriate quantity.The machine should consist of a storage section where these spices and snacks are stored.Design the machine in such a way that it is automatic and it is easily controlled by the user and it should have a good battery back up.The machine should consist of the shafts which can move in clockwise and anticlockwise directions so that it can mix spices and snacks properly.The machines main objective should be  that it should mix snacks and spices consistently before serving and it should be of small scale and portable.
+## VERSION 1.1
+Design a low cost snack masala mixing machine which is user friendly, which can mix the spices and snacks evenly and consistently. The machine should be poratble.
+## VERSION 1.2
+Design a low cost snack masala mixing machine, which is user friendly , and possess the good battery back up that can last upto 5 hours. The machine should be able to mix the spices and snacks evenly and consistently. The size of the machine should be of dimensions 5*5*5, and the machine should be portable.
+## VERSION 1.3
+Design a low cost snacks masala mixing machine that has to mix spices of users choices with ready made snacks in appropriate quantity. A machine should be automatic and possesing a good battery back up that can last upto 5 hours. The machines main objective should be that it should mix snack and spices consistently before serving, and the size of the machine should be of dimensions 5*5*5.
 
 ### EXISTING SOLUTIONS.
 There are many such machines in large scale eg: namkeen masala mixer, ribbon blander etc. the existing machines are costly less efficient and heavy. Our main aim is to convert those large scale machines to small scale which is low cost and more efficient. 
