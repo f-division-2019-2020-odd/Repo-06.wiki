@@ -9,7 +9,7 @@ Design a low cost machine that has to mix spices of users choice with the ready 
 |Low cost|Add spices of our choice in appropriate quantity|Mix the spices and snacks evenly|
 |Machine should consist storage section|Machine must be made portable|Serves the mixed snacks|
 |Good battery back up|Provides option entry to the users|Mixes snacks in short time|
-
+|Machine should be Automatic|Easily controlled by users|Movement of shafts|
 ### PRIORITY LIST
 |Objectives|Good battery back up|Storage section|low cost|Score|
 |--|--|--|--|--|
