@@ -11,8 +11,9 @@ Design a low cost machine that has to mix spices of users choice with the ready 
 |Good battery back up|Provides option entry to the users|Mixes snacks in short time|
 |Machine should be Automatic|Easily controlled by users|Movement of shafts|
 ### PRIORITY LIST
+
 |Objectives|Good battery back up|Storage section|low cost|Automatic|Score|
-|--|--|--|--|--|
+|--|--|--|--|--|--|
 |Good battery back up|*|0|0|0|0|
 |Storage section|1|*|0|1|2|
 |Low cost|1|1|*|1|3|
