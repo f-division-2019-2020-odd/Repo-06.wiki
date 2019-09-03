@@ -19,7 +19,8 @@ Design a low cost machine that has to mix spices of users choice with the ready 
 |Low cost|1|1|*|1|3|
 |Automatic|1|0|0|*|1|
 
-### SNACK TO BE USED- DRY PEAS
+### SNACK TO BE USED
+DRY PEAS
 
 ### EXISTING SOLUTIONS
 There are many such machines in large scale eg: namkeen masala mixer, ribbon blander etc. the existing machines are costly less efficient and heavy. Our main aim is to convert those large scale machines to small scale which is low cost and more efficient. 
