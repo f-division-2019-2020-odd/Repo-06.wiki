@@ -2,20 +2,20 @@
 A Restaurant serves a variety of snacks on their evening menu.The guests desire different types and level of spices on the snacks.The chef wants an automated solution that can help the guests select the desired type and level of spices for any snack.The snack and spices should be mixed by the machine consistently before serving.
 
 ### QUESTION ASKED BY THE ENGINEER TO THE CLIENT WHILE DESIGNING THE MACHINE. 
-|QUESTIONS SUCH AS|ANSWERS|OBJECTIVES/FUNCTION/CONSTRAINTS|
-|--|--|--|
-|What kind of machine should be designed?|portable|Objective|
-|Do you want the battery back up?|Yes|Constraint|
-|What variety of spices do you need?|Chilli and salty|Objective|
-|What is your budget for the machine?|Approximtely 5000|Constraint|
-|How compact the machine should be|5*5*5|Constraint|
-|Do you have something to say about its weight| 1-2kg|Objective|
-|How much should be the duration of battery back up|Atleast 5 hours| Constraint|
-|Do you want any other features|It should serve mixed snacks|Function|
-|What type of notification you want the machine to display|Buzzer/Beep/text message|Function|
-|What must be the time duration|2-3min|Function|
-|How do you want to instruct the machine about choice of flavour|Giving manual commands|Objective|
-|Rate of dispence|50gm|Function|
+|S.no|QUESTIONS SUCH AS|ANSWERS|OBJECTIVES/FUNCTION/CONSTRAINTS|
+|1|--|--|--|
+|2|What kind of machine should be designed?|portable|Objective|
+|3|Do you want the battery back up?|Yes|Constraint|
+|4|What variety of spices do you need?|Chilli and salty|Objective|
+|5|What is your budget for the machine?|Approximtely 5000|Constraint|
+|6|How compact the machine should be|5*5*5|Constraint|
+|7|Do you have something to say about its weight| 1-2kg|Objective|
+|8|How much should be the duration of battery back up|Atleast 5 hours| Constraint|
+|9|Do you want any other features|It should serve mixed snacks|Function|
+|10|What type of notification you want the machine to display|Buzzer/Beep/text message|Function|
+|11|What must be the time duration|2-3min|Function|
+|12|How do you want to instruct the machine about choice of flavour|Giving manual commands|Objective|
+|13|Rate of dispence|50gm|Function|
 
 ### Based on the information given the following table explains the requirements needed for better analyzation.
 |Observation|Outcome|
