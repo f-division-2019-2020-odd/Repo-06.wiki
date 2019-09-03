@@ -15,7 +15,7 @@ A Restaurant serves a variety of snacks on their evening menu.The guests desire 
 |9|What type of notification you want the machine to display|Buzzer/Beep/text message|Function|
 |10|What must be the time duration|2-3min|Function|
 |11|How do you want to instruct the machine about choice of flavour|Giving manual commands|Objective|
-|12|Rate of dispence|50gm|Function|
+|12|Rate of dispense|50gm|Function|
 
 ### Based on the information given the following table explains the requirements needed for better analyzation.
 |Observation|Outcome|
