@@ -8,10 +8,10 @@ A Restaurant serves a variety of snacks on their evening menu.The guests desire 
 |2|Do you want the battery back up?|Yes|Constraint|
 |3|What variety of spices do you need?|Chilli and salty|Objective|
 |4|What is your budget for the machine?|Approximtely 5000|Constraint|
-|5|How compact the machine should be|5*5*5|Constraint|
+|5|How compact the machine should be|5*5*5(lbh)|Constraint|
 |6|Do you have something to say about its weight| 1-2kg|Objective|
 |7|How much should be the duration of battery back up|Atleast 5 hours| Constraint|
-|8|Do you want any other features|It should serve mixed snacks|Function|
+|8|Do you want any other features|It should dispense mixed snacks|Function|
 |9|What type of notification you want the machine to display|Buzzer/Beep/text message|Function|
 |10|What must be the time duration|2-3min|Function|
 |11|How do you want to instruct the machine about choice of flavour|Giving manual commands|Objective|
