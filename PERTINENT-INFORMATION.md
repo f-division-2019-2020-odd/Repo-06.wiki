@@ -43,7 +43,7 @@ Design a low cost snack masala mixing machine which is user friendly, which can 
 ## VERSION 1.2
 Design a low cost snack masala mixing machine, which is user friendly , and possess the good battery back up that can last upto 5 hours. The machine should be able to mix the spices and snacks evenly and consistently. The size of the machine should be of dimensions 5*5*5, and the machine should be portable.
 ## VERSION 1.3
-Design a low cost snacks masala mixing machine that has to mix spices of users choices with ready made snacks in appropriate quantity. A machine should be automatic and possesing a good battery back up that can last upto 5 hours. The machines main objective should be that it should mix snack and spices consistently before serving, and the size of the machine should be of dimensions 5*5*5.
+Design a low cost snacks masala mixing machine that has to mix spices of users choices with ready made snacks in appropriate quantity. The machine should be automatic and possesing a good battery back up that can last upto 5 hours. The machine's main objective should be that it should mix snack and spices consistently before serving, and the size of the machine should be of dimensions 5*5*5lbh.
 
 ### EXISTING SOLUTIONS.
 There are many such machines in large scale eg: namkeen masala mixer, ribbon blander etc. the existing machines are costly less efficient and heavy. Our main aim is to convert those large scale machines to small scale which is low cost and more efficient. 
