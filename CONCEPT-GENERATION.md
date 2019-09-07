@@ -1,2 +1,0 @@
-**PROBLEM DEFINITION
-Design a low cost masala mixing machine that has to mix spices of users choice with ready made snacks in appropriate quantity. The machine should be automatic and possessing a good battery backup that can last upto 5 hours. The machine's main objective should be that it should mix the spices consistently before serving and the size of the machine should be of dimensions 5*5*5lbh
