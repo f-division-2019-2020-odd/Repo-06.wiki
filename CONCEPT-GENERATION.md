@@ -12,6 +12,7 @@ Design a low cost masala mixing machine that has to mix spices of users choice w
 ### BLACK BOX REPRESENTATION
 ![BLACK BOX REPRESENTATION](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/black%20box-page0001.jpg)
 ### FUNCTIONAL TREE
+
 ### GLASS BOZ REPRESENTATION
 ![glass box](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Glass%20box-page0001.jpg)
 
