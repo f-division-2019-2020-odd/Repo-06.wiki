@@ -16,7 +16,7 @@ Design a low cost masala mixing machine that has to mix spices of users choice w
 ### FUNCTIONAL TREE
 ![functional tree](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Function%20tree.jpg)
 ### GLASS BOX REPRESENTATION
-![glass box](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Glass%20box-page0001.jpg)
+![glass box](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Glass%20box.jpg)
 ### MORPHOLOGICAL CHART
 
 
