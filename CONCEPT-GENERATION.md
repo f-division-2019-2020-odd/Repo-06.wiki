@@ -6,7 +6,7 @@ Design a low cost masala mixing machine that has to mix spices of users choice w
 |---|---|
 |Energy- Electricity |Energy- Buzzer or Beep sound|
 |Material-Snacks and Spices|Material- Masala mixed snacks|
-|Data type-Choice of flavour|Data type-Alert message|
+|Data type-Choice of flavour|Data type-Dispense of mixed snack|
 ### BLACK BOX REPRESENTATION
 ![BLACK BOX REPRESENTATION](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/black%20box-page0001.jpg)
 ### LIST OF MAIN FUNCTIONS
