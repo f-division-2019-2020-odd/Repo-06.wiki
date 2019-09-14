@@ -18,12 +18,12 @@ Design a low cost masala mixing machine that has to mix spices of users choice w
 ### GLASS BOX REPRESENTATION
 ![glass box](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Glass%20box.jpg)
 ### MORPHOLOGICAL CHART
-|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|
-|--|--|--|--|
-|Storage of snacks and spices|Bowl|Cylinderical container|Rectangular container|
-|Dispense of snacks|Pipe|Slide bar|Bottle|
-|Dispense of spices|Pipe|Slide bar|Bottle|
-|Stirring/Mixing|Vibrator|Rotator|Blender| 
+|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
+|--|--|--|--|--|
+|Storage of snacks and spices|Bowl|Cylinderical container|Rectangular container|Conical container|
+|Dispense of snacks|Pipe|Slide bar|Bottle|Plastic canal|
+|Dispense of spices|Pipe|Slide bar|Bottle|Plastic canal|
+|Stirring/Mixing|Vibrator|Rotator|Blender|Revolver rod 
 ### Concept 1
 ![concept1](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Concept%201.jpeg)
 ### Concept 2
