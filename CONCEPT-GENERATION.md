@@ -20,7 +20,7 @@ Design a low cost masala mixing machine that has to mix spices of users choice w
 ### MORPHOLOGICAL CHART
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |--|--|--|--|--|
-|Storage of snacks and spices|Bowl|Cylinderical container|Rectangular container|Conical container|
+|Storage of snacks and spices|Bottle shaped container|Cylinderical container|Glass shaped container|Conical container|
 |Dispense of snacks|Pipe|Slide bar|Bottle|Plastic canal|
 |Dispense of spices|Pipe|Slide bar|Bottle|Plastic canal|
 |Stirring/Mixing|Vibrator|Rotator|Blender|Revolver rod 
