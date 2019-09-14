@@ -28,4 +28,5 @@ Design a low cost masala mixing machine that has to mix spices of users choice w
 ![concept1](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Concept%201.jpeg)
 ### Concept 2
 ![concept2](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Concept%202.jpeg)
+### Concept 3
 
