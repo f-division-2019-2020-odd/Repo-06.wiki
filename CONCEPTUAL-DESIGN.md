@@ -8,7 +8,7 @@ Design a low cost masala mixing machine that has to mix spices of users choice w
 |Material-Snacks and Spices|Material- Masala mixed snacks|
 |Data type-Choice of flavour|Data type-Dispense of mixed snack|
 ### BLACK BOX REPRESENTATION
-![blackbox](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/black%20box-page0001%20(1).jpg)
+![black box](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/black%20box-page0001.jpg)
 ### LIST OF MAIN FUNCTIONS
  # (1) STORAGE
  # (2) MIXING
