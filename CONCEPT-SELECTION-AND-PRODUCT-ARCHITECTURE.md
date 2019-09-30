@@ -71,3 +71,11 @@
 |Data|Yes|Yes|
 |Material|Yes|Yes|
 |Spatial|Yes|Yes|
+### 3.DISPENSION UNIT
+|Interaction|Storage|Dispension|
+|----|----|----|
+|Energy|No|Yes|
+|Data|No|Yes|
+|Material|No|Yes|
+|Spatial|No|Yes|
+|
