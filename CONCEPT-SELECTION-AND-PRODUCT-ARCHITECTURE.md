@@ -1,11 +1,14 @@
-### PRIORITIZED OBJECTIVES
+### **PRIORITIZED OBJECTIVES**
 1. Portable
 1. User friendly
 1. Compact
 1. Mixed snacks
 
+### PUGH CHART
 
-
+### JUSTIFICATIONS:
+|CONCEPT NO:|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
+|----|----|----|----|
 
 
 ### IDENTIFIED LIST OF SUBSYSTEMS
