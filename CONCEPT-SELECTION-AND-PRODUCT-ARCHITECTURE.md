@@ -25,7 +25,7 @@
 
 
 
-### JUSTIFICATIONS:
+### 3 JUSTIFICATIONS:
 |CONCEPT NO:|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
 |----|----|----|----|
 |1|**Portable**|0|Both concept 1 and concept 2 are smaller in size and hence can be moved from one place to other|
@@ -36,9 +36,6 @@
 ||**User friendly**|+|As compared concept 2,concept 3 is more user friendly, As concept 2 consists rotatory blades which can harm the user in concept 3 consist rod like structure the spices does not spill out|
 ||**Compact**|0|Concept 2 and concept 3 are same in compactability|
 ||**Mixed Snacks**|+|Since concept 2 consist of blades, the snack may turn into power whereas in concept 3 the snack and spice mix consistently because of rotation of the rod|
-
-
-### CLUSTERING OF SUB FUNCTIONS
 
 ## Clustering of sub functions and functions into subsystems in glass box or functional tree
 
@@ -61,9 +58,16 @@
 
 ### 1. STORAGE UNIT 
 
-|Interactions|Storage|Dispension|
+|Interactions|Mixing|Dispension|
 |----|----|----|
 |Energy|Yes|No|
 |Data|Yes|No|
 |Material|Yes|No|
 |Spatial|Yes|No|
+### 2.MIXING UNIT
+|Interactions|Storage|Dispension|
+|----|----|----|
+|Energy|Yes|Yes|
+|Data|Yes|Yes|
+|Material|Yes|Yes|
+|Spatial|Yes|Yes|
