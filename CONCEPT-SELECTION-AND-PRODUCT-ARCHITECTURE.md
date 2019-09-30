@@ -1,10 +1,10 @@
-### **PRIORITIZED OBJECTIVES**
+###  IDENTIFIED AND PRIORITIZED OBJECTIVES
 1. Portable
 1. User friendly
 1. Compact
 1. Mixed snacks
 
-### WEIGHTS ASSIGNED TO THE OBJECTIVES
+### 1. WEIGHTS ASSIGNED TO THE OBJECTIVES
 |**OBJECTIVES**|**WEIGHTAGE**|
 |----|----|
 |PORTABLE|7|
@@ -12,7 +12,18 @@
 |COMPACT|7|
 |MIXED SNACKS|9|
 
-### PUGH CHART
+### 2.PUGH CHART
+|objectives|Module 1|Module 2|Module 3|Module 4|Module 5|
+|--|--|--|--|--|--|
+|Portability|0|Datum|+|-|+|
+|User friendly|+|Datum|+|+|0|
+|Compact|-|Datum|0|0|+|
+|Mixing snacks|+|Datum|+|+|-|
+|+ Score|2|--|3|2|2|
+|- Score|-1|--|0|-1|-1|
+|Total|1|0|3|1|1|
+
+
 
 ### JUSTIFICATIONS:
 |CONCEPT NO:|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
@@ -21,6 +32,7 @@
 ||**User friendly**|+|As concept 1 has got the principle of vibrator it becomes more user friendly than concept 2 which has got the principle of rotating blades|
 ||**Compact**|-|In concept1 to mix the snacks and spices appropriately the vibrator need to be big enough and hence it cannot be compact like concept 2
 ||**Mixed Snacks**|+|Since concept 1 consists of a vibrator the snacks and the spices will mix properly unlike in concept 2 where the snacks may turn into powder due to the rotating blades|
+|3|**PORTABLE**|+|Since it is more compact ,easy to carry and can be easily used as compared to concept 2 it consist rotatory blades which needs more place|
 
 ### CLUSTERING OF SUB FUNCTIONS
 
@@ -51,14 +63,3 @@
 |Data|Yes|No|
 |Material|Yes|No|
 |Spatial|Yes|No|
-
-### PUGH CHART
-|objectives|Module 1|Module 2|Module 3|Module 4|Module 5|
-|--|--|--|--|--|--|
-|Portability|0|Datum|+|-|+|
-|User friendly|+|Datum|+|+|0|
-|Compact|-|Datum|0|0|+|
-|Mixing snacks|+|Datum|+|+|-|
-|+ Score|2|--|3|2|2|
-|- Score|-1|--|0|-1|-1|
-|Total|1|0|3|1|1|
