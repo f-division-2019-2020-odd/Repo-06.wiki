@@ -1,3 +1,13 @@
+### PRIORITIZED OBJECTIVES
+1. Portable
+1. User friendly
+1. Compact
+1. Mixed snacks
+
+
+
+
+
 ### IDENTIFIED LIST OF SUBSYSTEMS
 (1)  STORAGE UNIT
 
