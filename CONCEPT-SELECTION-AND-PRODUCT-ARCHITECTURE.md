@@ -36,6 +36,10 @@
 ||**User friendly**|+|As compared concept 2,concept 3 is more user friendly, As concept 2 consists rotatory blades which can harm the user in concept 3 consist rod like structure the spices does not spill out|
 ||**Compact**|0|Concept 2 and concept 3 are same in compactability|
 ||**Mixed Snacks**|+|Since concept 2 consist of blades, the snack may turn into power whereas in concept 3 the snack and spice mix consistently because of rotation of the rod|
+|4|**Portable**|+|Since it consists of stand it can be easily carried than concept 2|
+||**User friendly|0|Concept 5 is same as concept 2|
+||**Compact**|+|Concept 5 does not consume much space|
+||**Mixed snacks**|-|Since our snacks that is peas is very small it cannot be mixed properly with spices in concept 5 but it can mix consistently in concept 2|
 
 ## Clustering of sub functions and functions into subsystems in glass box or functional tree
 
