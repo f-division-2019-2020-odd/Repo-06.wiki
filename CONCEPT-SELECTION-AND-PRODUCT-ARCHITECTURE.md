@@ -78,4 +78,3 @@
 |Data|No|Yes|
 |Material|No|Yes|
 |Spatial|No|Yes|
-|
