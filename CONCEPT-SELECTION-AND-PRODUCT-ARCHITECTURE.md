@@ -51,3 +51,14 @@
 |Data|Yes|No|
 |Material|Yes|No|
 |Spatial|Yes|No|
+
+### PUGH CHART
+|objectives|Module 1|Module 2|Module 3|Module 4|Module 5|
+|--|--|--|--|--|--|
+|Portability|0|Datum|+|-|+|
+|User friendly|+|Datum|+|+|0|
+|Compact|-|Datum|0|0|+|
+|Mixing snacks|+|Datum|+|+|-|
+|+ Score|2|--|3|2|2|
+|- Score|-1|--|0|-1|-1|
+|Total|1|0|3|1|1|
