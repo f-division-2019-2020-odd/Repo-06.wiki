@@ -17,11 +17,16 @@
 ### JUSTIFICATIONS:
 |CONCEPT NO:|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
 |----|----|----|----|
-|1|PORTABLE|0|Both concept 1 and concept 2 are smaller in size and hence can be moved from one place to other|
-||USER FRIENDLY|+|As concept 1 has got the principle of vibrator it becomes more user friendly than concept 2 which has got the principle of rotating blades|
-||COMPACT|-|In concept1 to mix the snacks and spices appropriately the vibrator need to be big enough and hence it cannot be compact like concept 2
-||MIXED SNACKS|+|Since concept 1 consists of a vibrator the snacks and the spices will mix properly unlike in concept 2 where the snacks may turn into powder due to the rotating blades|
+|1|**Portable**|0|Both concept 1 and concept 2 are smaller in size and hence can be moved from one place to other|
+||**User friendly**|+|As concept 1 has got the principle of vibrator it becomes more user friendly than concept 2 which has got the principle of rotating blades|
+||**Compact**|-|In concept1 to mix the snacks and spices appropriately the vibrator need to be big enough and hence it cannot be compact like concept 2
+||**Mixed Snacks**|+|Since concept 1 consists of a vibrator the snacks and the spices will mix properly unlike in concept 2 where the snacks may turn into powder due to the rotating blades|
 
+### CLUSTERING OF SUB FUNCTIONS
+
+## Clustering of sub functions and functions into subsystems in glass box or functional tree
+
+![sub systems](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/SUB%20SYSTEMS-page0001.jpg)
 ### IDENTIFIED LIST OF SUBSYSTEMS
 **(1)  STORAGE UNIT**
 
@@ -36,7 +41,7 @@
 
 **Data Interactions** : Signals that must be processed from one sub system to the next
 
-**Spatial Interactions** : Geometric Dimensions, Degrees of freedom, tolerances and Constraints that must be maintained between the subsystems.
+**Spatial Interactions** : Geometric Dimensions, Degrees of freedom, tolerances and Constraints that must be maintained                             between the subsystems.
 
 ### 1. STORAGE UNIT 
 
