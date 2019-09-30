@@ -30,9 +30,13 @@
 |----|----|----|----|
 |1|**Portable**|0|Both concept 1 and concept 2 are smaller in size and hence can be moved from one place to other|
 ||**User friendly**|+|As concept 1 has got the principle of vibrator it becomes more user friendly than concept 2 which has got the principle of rotating blades|
-||**Compact**|-|In concept1 to mix the snacks and spices appropriately the vibrator need to be big enough and hence it cannot be compact like concept 2
+||**Compact**|-|In concept 1 to mix the snacks and spices appropriately the vibrator need to be big enough and hence it cannot be compact like concept 2
 ||**Mixed Snacks**|+|Since concept 1 consists of a vibrator the snacks and the spices will mix properly unlike in concept 2 where the snacks may turn into powder due to the rotating blades|
-|3|**PORTABLE**|+|Since it is more compact ,easy to carry and can be easily used as compared to concept 2 it consist rotatory blades which needs more place|
+|3|**PORTABLE**|+|Since concept 3 is more compact ,easy to carry and can be easily used as compared to concept 2 it consist rotatory blades which needs more place|
+||**User friendly**|+|As compared concept 2,concept 3 is more user friendly, As concept 2 consists rotatory blades which can harm the user in concept 3 consist rod like structure the spices does not spill out|
+||**Compact**|0|Concept 2 and concept 3 are same in compactability|
+||**Mixed Snacks**|+|Since concept 2 consist of blades, the snack may turn into power whereas in concept 3 the snack and spice mix consistently because of rotation of the rod|
+
 
 ### CLUSTERING OF SUB FUNCTIONS
 
