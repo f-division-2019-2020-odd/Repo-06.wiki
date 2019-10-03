@@ -24,13 +24,13 @@ Design a low cost masala mixing machine that has to mix spices of users choice w
 |Dispense of snacks|Pipe|Slide bar|Curved bar|Plastic canal|
 |Dispense of spices|Pipe|Slide bar|Curved bar|Plastic canal|
 |Stirring/Mixing|Vibrator|Rotator|Blender|Revolver rod 
-### Concept 1
+### Concept 1(Ankita)
 ![concept1](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Concept%201.jpeg)
-### Concept 2
+### Concept 2(Arpita)
 ![concept2](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Concept%202.jpeg)
-### Concept 3
+### Concept 3(Uday)
 ![concept3](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Concept%203.jpeg)
-### Concept 4
+### Concept 4(Pranita)
 ![concepty4](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Concept%204.jpeg)
-### Concept 5
+### Concept 5(Karthik)
 ![concept5](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Concept%205.jpeg)
