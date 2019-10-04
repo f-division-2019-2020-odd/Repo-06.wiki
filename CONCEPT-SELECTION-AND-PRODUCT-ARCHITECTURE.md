@@ -46,7 +46,7 @@
 ||**Mixed snacks**|-|Since our snacks (peas) is very small ,it cannot be mixed properly with spices whereas in concept 5  it can mix consistently in concept 2|
 
 ## The best concept selected is-  **CONCEPT-3**
-![img](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/FINAL%20DESIGN.jpeg)
+![concepty3](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Concept%204.jpeg)
 
 ## Clustering of sub functions and functions into subsystems in glass box or functional tree
 
