@@ -36,7 +36,7 @@
 ||**User friendly**|+|Concept 4 is more user friendly than Concept 2 as the mixing process is done in a closed component, so there is no chance of spilling of snacks|
 ||**Compact**|0|In terms of compactability both Concept 4 and Concept 2 are the same|
 ||**Mixed snacks**|+|The snacks and the spices enter the mixing container through a slant area which intakes maximum quantity of snacks and so large amount of snacks and spices can be mixed|
-|4||**Portable**|+|Since concept 3 is more compact ,easy to carry and can be easily used as compared to concept 2 which consists of rotatory blades which needs more place|
+|4|**Portable**|+|Since concept 3 is more compact ,easy to carry and can be easily used as compared to concept 2 which consists of rotatory blades which needs more place|
 ||**User friendly**|+|As compared concept 2,concept 3 is more user friendly, As concept 2 consists rotatory blades which can harm the user , but in concept 3 consists a circular structure and hence spices does not spill out|
 ||**Compact**|0|Concept 2 and concept 3 are same in compactability|
 ||**Mixed Snacks**|+|Since concept 2 consist of blades, the snack may turn into power whereas in concept 3 the snack and spice mix consistently because of rotation of the circular structure|
