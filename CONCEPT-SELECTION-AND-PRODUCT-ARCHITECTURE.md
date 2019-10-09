@@ -32,14 +32,14 @@
 ||**User friendly**|+|As concept 1 has got the principle of vibrator it becomes more user friendly than concept 2 which has got the principle of rotating blades|
 ||**Compact**|-|In concept 1 to mix the snacks and spices appropriately the vibrator need to be big enough and hence it cannot be compact like concept 2
 ||**Mixed Snacks**|+|Since concept 1 consists of a vibrator the snacks and the spices will mix properly unlike in concept 2 where the snacks may turn into powder due to the rotating blades|
-|3|**Portable**|+|Since concept 3 is more compact ,easy to carry and can be easily used as compared to concept 2 which consists of rotatory blades which needs more place|
-||**User friendly**|+|As compared concept 2,concept 3 is more user friendly, As concept 2 consists rotatory blades which can harm the user , but in concept 3 consists a circular structure and hence spices does not spill out|
-||**Compact**|0|Concept 2 and concept 3 are same in compactability|
-||**Mixed Snacks**|+|Since concept 2 consist of blades, the snack may turn into power whereas in concept 3 the snack and spice mix consistently because of rotation of the circular structure|
-|4|**Portable**|-|Concept 4 is more complex because it consists of rod like rotatory machine for mixing snacks and spices so it can't be portable|
+|3|**Portable**|-|Concept 4 is more complex because it consists of rod like rotatory machine for mixing snacks and spices so it can't be portable|
 ||**User friendly**|+|Concept 4 is more user friendly than Concept 2 as the mixing process is done in a closed component, so there is no chance of spilling of snacks|
 ||**Compact**|0|In terms of compactability both Concept 4 and Concept 2 are the same|
 ||**Mixed snacks**|+|The snacks and the spices enter the mixing container through a slant area which intakes maximum quantity of snacks and so large amount of snacks and spices can be mixed|
+|4||**Portable**|+|Since concept 3 is more compact ,easy to carry and can be easily used as compared to concept 2 which consists of rotatory blades which needs more place|
+||**User friendly**|+|As compared concept 2,concept 3 is more user friendly, As concept 2 consists rotatory blades which can harm the user , but in concept 3 consists a circular structure and hence spices does not spill out|
+||**Compact**|0|Concept 2 and concept 3 are same in compactability|
+||**Mixed Snacks**|+|Since concept 2 consist of blades, the snack may turn into power whereas in concept 3 the snack and spice mix consistently because of rotation of the circular structure|
 |5|**Portable**|+|Since it consists of stand it can be easily carried when compared to concept 2|
 ||**User friendly**|0|Concept 5 is also user friendly as concept 2|
 ||**Compact**|+|Concept 5 does not consume much space|
@@ -59,7 +59,7 @@
 **(3)  DISPENSION UNIT**
 
 ### SYSTEM INTERACTION DETAILS TABLE:
-**Material Interactions** : Solids, Liquids and Gases that flow from one sub system to other
+**Material Interactions** : Materials(Snacks and spices)that flow from one sub system to other
 
 **Energy Interactions** : Energies that must be transmitted or shielded between sub system
 
