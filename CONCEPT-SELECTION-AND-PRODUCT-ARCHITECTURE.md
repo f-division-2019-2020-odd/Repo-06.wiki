@@ -2,7 +2,7 @@
 1. Portable
 1. User friendly
 1. Compact
-1. Mixed snacks
+1. Mixing snacks
 
 ### 1. WEIGHTS ASSIGNED TO THE OBJECTIVES
 |**OBJECTIVES**|**WEIGHTAGE**|
@@ -10,7 +10,7 @@
 |PORTABLE|7|
 |USER FRIENDLY|8|
 |COMPACT|7|
-|MIXED SNACKS|9|
+|MIXING SNACKS|9|
 
 ### 2.PUGH CHART
 |objectives|Module 1|Module 2|Module 3|Module 4|Module 5|
