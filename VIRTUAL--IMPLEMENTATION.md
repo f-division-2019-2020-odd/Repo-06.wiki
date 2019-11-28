@@ -1,1 +1,30 @@
+### 3D MODELS
+
+## Mixing unit
+![mixing unit](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Mixing%20unit.png)
+
+## Storage unit
+![container](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Container.jpg)
+
+## Dispensing unit
+![dispension](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/dispensing%20unit.jpeg)
+
+### CIRCUIT DIAGRAM
 ![circuit](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Circuit%20diagram%20(1).PNG)
+
+### FLOW CHART
+![Fc](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/FC.jpg)
+
+### BILL OF MATERIALS
+
+| S.no| Part Name| Material with which the part is made up of| Description| Quantity| Fabrication|
+|--|--|--|--|--|--|
+|(1)|Masala mixing container| Plastic||1|Cutting,Drilling|
+|(2)|Snacks storage container| Plastic||1|Drilling|
+|(3)|Spices storage containers| Plastic||2|Drilling|
+|(4)|Frame| Foam Sheet||5mm,10mm,8mm|Cutting,Drilling|
+|(5)|Slant area| Foam Sheet||5mm|Cutting,Drilling|
+|(6)|DC Motor||30 rpm||
+|(7)|Dispensing units |PVC Pipe|2cm|1|Cutting|
+
+### MOTOR SIZING AND BATTERY SIZING
