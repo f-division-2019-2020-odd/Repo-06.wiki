@@ -3,8 +3,16 @@
  Name of the sub-system= **DISPENSION UNIT**
 
  **Fabrication plan**
+The dispension is carried out by Servo motors.
 
  **Interaction aspect details**
+
+|Interaction|Storage|Dispension|
+|----|----|----|
+|Energy|No|Yes|
+|Data|No|Yes|
+|Material|No|Yes|
+|Spatial|No|Yes|
 
  **Program**
 
