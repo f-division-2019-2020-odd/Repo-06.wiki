@@ -3,6 +3,7 @@
  Name of the sub-system= **STORAGE UNIT**
 
  **Fabrication plan**
+
 It involves three containers i.e. 2 for spices and 1 for snacks. They are connected to PVC pipes 
 
  **Interaction aspect details**
