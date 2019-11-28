@@ -18,6 +18,7 @@ The mixing unit consists of Blades made up of foam sheet and the mixing unit rot
  **Program**
 
 **Image**
+
 ![MU](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/mi.jpeg)
 
 ### **TESTING PHASE**
