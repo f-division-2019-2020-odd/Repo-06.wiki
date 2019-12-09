@@ -10,7 +10,7 @@
 ![dispension](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/dispensing%20unit.jpeg)
 
 ### CIRCUIT DIAGRAM
-![circuit](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Circuit%20diagram%20(1).PNG)
+![circuit](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Circuit%20final.jpeg)
 
 ### FLOW CHART
 ![Fc](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/FC.jpg)
@@ -26,5 +26,9 @@
 |(5)|Slant area| Foam Sheet||5mm|Cutting,Drilling|
 |(6)|DC Motor||30 rpm||
 |(7)|Dispensing units |PVC Pipe|2cm|1|Cutting|
+
+![bill](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/bill.jpeg)
+
+![BOM2](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/BOM2.jpeg)
 
 ### MOTOR SIZING AND BATTERY SIZING
