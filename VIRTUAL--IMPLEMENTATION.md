@@ -39,3 +39,9 @@
 ![BOM2](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/BOM2.jpeg)
 
 ### MOTOR SIZING AND BATTERY SIZING
+
+![1](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/1.jpeg)
+
+![2](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/2.jpeg)
+
+![3](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/3.jpeg)
