@@ -5,9 +5,16 @@
 
 ## Storage unit
 ![container](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Container.jpg)
+![SU](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/SU.jpeg)
 
 ## Dispensing unit
 ![dispension](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/dispensing%20unit.jpeg)
+![DU](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/DU.jpeg)
+
+## ASSEMBLY
+![as](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Assembly.jpeg)
+
+![as2](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/assembly1.jpeg)
 
 ### CIRCUIT DIAGRAM
 ![circuit](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Circuit%20final.jpeg)
