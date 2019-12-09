@@ -13,7 +13,7 @@
 ![circuit](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Circuit%20final.jpeg)
 
 ### FLOW CHART
-![Fc](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/FC.jpg)
+![flow chart](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/fc%20FINAL.jpg)
 
 ### BILL OF MATERIALS
 
