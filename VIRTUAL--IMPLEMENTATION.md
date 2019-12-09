@@ -16,6 +16,10 @@
 
 ![as2](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/assembly1.jpeg)
 
+### IMAGE OF APP USED FOR CONTROLLING OUR MODEL
+
+![APP](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/app.jpeg)
+
 ### CIRCUIT DIAGRAM
 ![circuit](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/Circuit%20final.jpeg)
 
