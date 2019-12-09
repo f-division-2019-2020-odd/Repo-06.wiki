@@ -4,7 +4,7 @@
 
  **Fabrication plan**
 
-The dispension is carried out by Servo motors.
+The dispensing mechanism is carried out by a DC motor of 30rpm.
 
  **Interaction aspect details**
 
@@ -18,6 +18,8 @@ The dispension is carried out by Servo motors.
  **Program**
 
 **Image**
+
+![dispension](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/dispension.png)
 
 ![Du](https://github.com/f-division-2019-2020-odd/Repo-06/blob/master/DU.jpeg)
 
