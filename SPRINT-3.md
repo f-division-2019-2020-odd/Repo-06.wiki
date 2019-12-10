@@ -27,6 +27,12 @@ The dispensing mechanism is carried out by a DC motor of 30rpm.
 
 **Functionality test report**
 
+According to the functionality of this sprint it should dispense properly without spilling the snack.
+
 **Integration test results**
 
+At this point we integrate Sprint 1,Sprint 2 and Sprint 3 so here from Dispensing the snacks and spices from storage till mixing the snack and dispensing takes place
+
 **Performance test results**
+
+Peas and Spices falls into the mixing container with the help of slant area and it works properly without spilling the snack
